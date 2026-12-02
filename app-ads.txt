@@ -304,6 +304,9 @@ zmaticoo.com, 5135655, RESELLER
 mintegral.com, 45815, DIRECT, 0aeed750c80d6423
 pokkt.com, 7139, RESELLER, c45702d9311e25fd
 appads.in, 107139, RESELLER
+ompventures.com, 40364, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
 pubmatic.com, 156520, RESELLER, 5d62403b186f2ace
 criteo.com, B-057955, RESELLER, 9fac4a4a87c2a44f
 bigo.sg, 130, RESELLER
